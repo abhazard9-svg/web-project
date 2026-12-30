@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game FPS | BenchSpec</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Bench<span>Spec</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Overview</a>
+        <a href="compare.html">Compare GPUs</a>
+        <a href="games.html" class="active">Game FPS</a>
+        <a href="about.html">Methodology</a>
+        <a href="contact.html">Submit Run</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Per-Title Frame Rates</p>
+        <h1>Game Benchmark Charts</h1>
+      </div>
+      <div class="toolbar" id="resSwitch">
+        <button class="chip active" data-res="1080p">1080p High</button>
+        <button class="chip" data-res="1440p">1440p High</button>
+      </div>
+    </div>
+
+    <div id="gameCharts" class="charts-stack"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>BenchSpec &mdash; Web Engineering Semester Project</span>
+      <span>60 FPS = smooth baseline &bull; 100+ FPS = high refresh</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

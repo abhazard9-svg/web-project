@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Run | BenchSpec</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Bench<span>Spec</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Overview</a>
+        <a href="compare.html">Compare GPUs</a>
+        <a href="games.html">Game FPS</a>
+        <a href="about.html">Methodology</a>
+        <a href="contact.html" class="active">Submit Run</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page narrow">
+    <p class="kicker">Community Log</p>
+    <h1>Submit a Benchmark Run</h1>
+    <p class="subtitle">Validated entries are stored in browser <code>localStorage</code> and appear immediately in the table below.</p>
+
+    <form id="runForm" class="panel form-grid" novalidate>
+      <label class="field">
+        <span>Tester Name</span>
+        <input type="text" id="testerName" class="input" placeholder="e.g. Hamza Tariq">
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" id="testerEmail" class="input" placeholder="name@example.com">
+      </label>
+      <label class="field">
+        <span>GPU Model</span>
+        <input type="text" id="runGpu" class="input" placeholder="e.g. Radeon RX 6600">
+      </label>
+      <label class="field">
+        <span>1080p Avg FPS</span>
+        <input type="number" id="runFps" class="input" placeholder="e.g. 94">
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Save Benchmark Run</button>
+        <span id="runMsg" class="status-msg"></span>
+      </div>
+    </form>
+
+    <div class="table-card section">
+      <table>
+        <thead>
+          <tr>
+            <th>Tester</th>
+            <th>GPU</th>
+            <th>1080p FPS</th>
+          </tr>
+        </thead>
+        <tbody id="savedRunsBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>BenchSpec &mdash; Web Engineering Semester Project</span>
+      <span>Client-side validation + localStorage</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

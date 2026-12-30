@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare GPUs | BenchSpec</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Bench<span>Spec</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Overview</a>
+        <a href="compare.html" class="active">Compare GPUs</a>
+        <a href="games.html">Game FPS</a>
+        <a href="about.html">Methodology</a>
+        <a href="contact.html">Submit Run</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Specification Directory</p>
+        <h1>Graphics Card Specs</h1>
+      </div>
+      <div class="toolbar">
+        <button class="chip active" data-vendor="all">All</button>
+        <button class="chip" data-vendor="AMD">AMD</button>
+        <button class="chip" data-vendor="NVIDIA">NVIDIA</button>
+        <input type="search" id="gpuSearch" class="input" placeholder="Filter model...">
+      </div>
+    </div>
+
+    <div id="specGrid" class="spec-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>BenchSpec &mdash; Web Engineering Semester Project</span>
+      <span>Drop matching .jpg files into images/ to show photos</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

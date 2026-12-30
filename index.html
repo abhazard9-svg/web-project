@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BenchSpec | PC GPU Benchmarks & PKR Value</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Bench<span>Spec</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="active">Overview</a>
+        <a href="compare.html">Compare GPUs</a>
+        <a href="games.html">Game FPS</a>
+        <a href="about.html">Methodology</a>
+        <a href="contact.html">Submit Run</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <section class="intro-band">
+      <div>
+        <p class="kicker">Hardware Benchmark Index &bull; Pakistan Reference Prices</p>
+        <h1>GPU gaming speed and PKR value, side by side.</h1>
+        <p class="subtitle">Pick two graphics cards below to compare 1080p High average FPS, VRAM, board power, and rupees paid per frame.</p>
+      </div>
+      <div class="quick-links">
+        <a href="compare.html" class="btn btn-primary">Full Spec Sheet</a>
+        <a href="games.html" class="btn btn-secondary">Browse by Game</a>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Quick GPU comparison">
+      <div class="panel-head">
+        <h2>Quick Head-to-Head</h2>
+        <div class="picker-row">
+          <label class="picker">
+            <span>Card A</span>
+            <select id="pickA"></select>
+          </label>
+          <label class="picker">
+            <span>Card B</span>
+            <select id="pickB"></select>
+          </label>
+        </div>
+      </div>
+      <div id="headToHead" class="h2h-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>1080p High Hierarchy (Sample Average)</h2>
+        <span class="meta">Test baseline: Ryzen 5 5600 &bull; 16GB DDR4-3200</span>
+      </div>
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Graphics Card</th>
+              <th>VRAM</th>
+              <th>1080p FPS</th>
+              <th>1440p FPS</th>
+              <th>TDP</th>
+              <th>Est. Price</th>
+              <th>PKR / FPS</th>
+            </tr>
+          </thead>
+          <tbody id="hierarchyBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>BenchSpec &mdash; Web Engineering Semester Project</span>
+      <span>Reference FPS &amp; PKR figures for academic comparison</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
